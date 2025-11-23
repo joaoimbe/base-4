@@ -1,0 +1,493 @@
+[
+{
+    "nome":"Primeira prancha de surf",
+    "descricao":"Os que deram vida ao surf",
+    "ano": "1938",
+    "link":"https://www.bing.com/ck/a?!&&p=c536150f7e0fa51dc725a6e9a405c5c85f3da0eeaf3877d8f6922ea4b3518a28JmltdHM9MTc2MzUxMDQwMA&ptn=3&ver=2&hsh=4&fclid=01ca5a27-8c8f-6d8a-2d70-4ca18d4f6c28&u=a1L3ZpZGVvcy9yaXZlcnZpZXcvcmVsYXRlZHZpZGVvP3E9cHJpbWVpcmErcHJhbmNoYStkZStzdXJmJiZtaWQ9RjU2NjhBMUEzQUE3MzhGRTkzMUFGNTY2OEExQTNBQTczOEZFOTMxQSZGT1JNPVZBTUdaQw"
+
+},
+{
+    "nome":"O primeiros surfistas",
+    "descricao":"De frente a frente com a mãe natureza!",
+    "ano": "1912",
+    "link":"https://www.bing.com/videos/riverview/relatedvideo?&q=o+primeiro+surfista+registrado&&mid=00F893A5465A2A97A1FC00F893A5465A2A97A1FC&&FORM=VRDGAR"
+},
+{
+    "nome": "Tom Blake e a Prancha Oca com Quilha",
+    "descricao": "Tom Blake revolucionou o esporte ao criar pranchas ocas mais leves em 1929 e ao adicionar a primeira quilha a uma prancha de surf em 1935, aumentando drasticamente a estabilidade e o controle.",
+    "ano": "1935",
+    "link": "https://www.surfertoday.com/surfing/the-story-of-the-surfboard-fin"
+},
+{
+    "nome": "A Revolução da Shortboard (Pranchinha)",
+    "descricao": "No final dos anos 60, shapers e surfistas como Bob McTavish e Dick Brewer introduziram pranchas menores, mais leves e mais manobráveis, conhecidas como 'shortboards', o que permitiu um surf mais rápido e radical.",
+    "ano": "1967",
+    "link": "https://www.surfer.com/features/the-shortboard-revolution-a-historical-document/"
+},
+{
+    "nome": "Criação do Circuito Mundial de Surf",
+    "descricao": "Em 1976, foi fundado o primeiro circuito profissional de surf, o International Professional Surfers (IPS), que mais tarde se tornou a Association of Surfing Professionals (ASP) e hoje é a World Surf League (WSL).",
+    "ano": "1976",
+    "link": "https://www.worldsurfleague.com/posts/452770/a-timeline-of-professional-surfings-history" 
+},
+
+
+    {
+        "nome": "As Origens Polinésias e os 'Caballitos de Totora'",
+        "descricao": "As primeiras evidências do surf vêm dos povos polinésios por volta de 1500 a.C., que o viam como parte de sua cultura e espiritualidade. [1] Há também registros de que povos antigos no Peru usavam 'Caballitos de Totora', uma espécie de canoa de junco, para deslizar sobre as ondas, o que muitos consideram uma das formas mais antigas de surf. [1, 13]",
+        "ano": "-1500",
+        "link": "https://blog.hawaiivirtual.com.br/historia-do-surf/"
+    },
+    {
+        "nome": "Duke Kahanamoku, o Pai do Surf Moderno",
+        "descricao": "No início do século XX, o campeão olímpico de natação havaiano Duke Kahanamoku popularizou o surf globalmente. [19, 21] Após ganhar fama nas Olimpíadas de 1912, ele viajou pelo mundo, fazendo demonstrações do esporte e é amplamente considerado o 'pai' do surf moderno. [1, 24]",
+        "ano": "1912",
+        "link": "https://www.surfertoday.com/surfing/duke-kahanamoku-the-father-of-modern-surfing"
+    },
+    {
+        "nome": "A Invenção do Leash (Cordinha)",
+        "descricao": "Na década de 1970, o leash (ou cordinha) foi introduzido, aumentando drasticamente a segurança no esporte. [1] Inicialmente improvisado com materiais como cabos de telefone, o acessório evita que a prancha se afaste do surfista após uma queda, facilitando a recuperação e prevenindo acidentes. [8]",
+        "ano": "1971",
+        "link": "https://www.surfertoday.com/surfing/the-story-of-the-surf-leash"
+    },
+    {
+        "nome": "A Configuração 'Thruster' (Tri-quilha) de Simon Anderson",
+        "descricao": "Em 1980, o shaper e surfista australiano Simon Anderson criou o sistema de três quilhas 'Thruster'. Essa inovação combinou a estabilidade das quilhas duplas com o controle de uma quilha central, tornando-se o padrão para pranchas de alta performance e revolucionando as manobras no surf.",
+        "ano": "1980",
+        "link": "https://www.surfertoday.com/surfing/the-story-of-the-thruster-surfboard"
+    },
+    {
+        "nome": "O Surf se Torna Esporte Olímpico",
+        "descricao": "Um marco histórico para o esporte foi sua inclusão nos Jogos Olímpicos de Verão de Tóquio em 2020 (realizados em 2021). [1] A estreia olímpica deu ao surf uma visibilidade sem precedentes, com o brasileiro Ítalo Ferreira ganhando a primeira medalha de ouro masculina na modalidade. [1]",
+        "ano": "2020",
+        "link": "https://olympics.com/en/sports/surfing/"
+    },
+    {
+        "nome": "A Ascensão das Piscinas de Ondas",
+        "descricao": "A partir de 2015, com a criação do Surf Ranch por Kelly Slater e a tecnologia da Wavegarden, as piscinas de ondas artificiais se tornaram uma realidade viável. [26] Essa inovação permite a prática do surf longe da costa e oferece ondas perfeitas e consistentes para treino e competições. [26]",
+        "ano": "2015",
+        "link": "https://www.surfer.com/features/the-definitive-history-of-wave-pools/"
+     },
+    
+
+    {
+        "nome": "Invenção do Wetsuit (Roupa de Borracha)",
+        "descricao": "Jack O'Neill começou a experimentar com neoprene nos anos 50 para criar roupas que permitissem surfar em águas frias. Sua inovação, o wetsuit, expandiu o surf para regiões de clima temperado e frio em todo o mundo.",
+        "ano": "1952",
+        "link": "https://www.surfertoday.com/surfing/the-history-of-the-wetsuit"
+    },
+    {
+        "nome": "O Fenômeno 'Gidget' e a Cultura Pop",
+        "descricao": "O livro de 1957 'Gidget: The Little Girl with Big Ideas' e o filme de 1959 popularizaram o surf na cultura mainstream, transformando-o em um fenômeno cultural e atraindo uma nova geração para o esporte.",
+        "ano": "1957",
+        "link": "https://www.surfline.com/surf-news/gidget-is-60/29438"
+    },
+    {
+        "nome": "A Era da 'Surf Music'",
+        "descricao": "No início dos anos 60, bandas como The Beach Boys e Dick Dale and The Del-Tones criaram a trilha sonora do surf. A 'Surf Music' capturou a energia do esporte e ajudou a definir a identidade da cultura surf.",
+        "ano": "1961",
+        "link": "https://www.liveabout.com/the-history-of-surf-music-2522497"
+    },
+    {
+        "nome": "Miki Dora, o 'Rei de Malibu'",
+        "descricao": "Miki 'Da Cat' Dora foi um dos surfistas mais icônicos e enigmáticos dos anos 50 e 60. Seu estilo rebelde e elegante em Malibu personificou a contracultura do surf da época.",
+        "ano": "1960",
+        "link": "https://www.surfer.com/features/miki-dora-the-king-of-malibu/"
+    },
+    {
+        "nome": "O Filme 'The Endless Summer'",
+        "descricao": "Lançado em 1966, o documentário de Bruce Brown 'The Endless Summer' seguiu dois surfistas em uma jornada global em busca da onda perfeita. O filme foi um sucesso estrondoso e inspirou milhões a sonhar com uma vida de surf e viagens.",
+        "ano": "1966",
+        "link": "https://www.surfertoday.com/movies/the-endless-summer-the-story-of-a-cult-surf-film"
+    },
+    {
+        "nome": "Gerry Lopez, o 'Mr. Pipeline'",
+        "descricao": "Nos anos 70, Gerry Lopez definiu o que era surfar em Pipeline, no Havaí, com um estilo calmo e fluído dentro de tubos perigosos. Ele se tornou um ícone do 'soul surfing' e mestre dos tubos.",
+        "ano": "1972",
+        "link": "https://www.worldsurfleague.com/posts/452770/a-timeline-of-professional-surfings-history"
+    },
+    {
+        "nome": "Mark Richards e a 'Twin Fin' (Bi-quilha)",
+        "descricao": "No final dos anos 70 e início dos 80, o australiano Mark Richards dominou o circuito mundial com suas pranchas bi-quilha (twin fin), que ofereciam velocidade e fluidez. Ele venceu quatro títulos mundiais consecutivos (1979-1982).",
+        "ano": "1979",
+        "link": "https://www.surfer.com/features/mark-richards-and-the-twin-fin/"
+    },
+    {
+        "nome": "O Nascimento do Tow-in Surfing",
+        "descricao": "No início dos anos 90, surfistas como Laird Hamilton e Buzzy Kerbox começaram a usar jet skis para rebocar ('tow-in') uns aos outros em ondas gigantes que eram impossíveis de remar, abrindo uma nova fronteira no surf de ondas grandes.",
+        "ano": "1992",
+        "link": "https://www.surfertoday.com/surfing/the-history-of-tow-in-surfing"
+    },
+    {
+        "nome": "Lisa Andersen e a Explosão do Surf Feminino",
+        "descricao": "Com quatro títulos mundiais consecutivos (1994-1997) e um estilo poderoso e progressivo, Lisa Andersen inspirou uma geração de surfistas mulheres e ajudou a legitimar o surf feminino profissional.",
+        "ano": "1994",
+        "link": "https://www.worldsurfleague.com/posts/452770/a-timeline-of-professional-surfings-history"
+    },
+    {
+        "nome": "Kelly Slater: O Início da Dinastia",
+        "descricao": "Em 1992, Kelly Slater venceu seu primeiro título mundial, tornando-se o campeão mais jovem da história. Foi o começo de uma carreira sem precedentes que o levaria a conquistar 11 títulos mundiais e redefinir o surf de performance.",
+        "ano": "1992",
+        "link": "https://www.worldsurfleague.com/athletes/553/kelly-slater/tour"
+    },
+    {
+        "nome": "A Onda do Milênio em Teahupo'o",
+        "descricao": "Em agosto de 2000, Laird Hamilton surfou uma onda em Teahupo'o, Tahiti, que foi considerada a 'onda mais pesada' já surfada. A imagem dele no tubo espesso e assustador chocou o mundo e se tornou um ícone do surf de ondas grandes.",
+        "ano": "2000",
+        "link": "https://www.surfer.com/features/laird-hamiltons-millennium-wave/"
+    },
+    {
+        "nome": "Andy Irons: A Rivalidade com Slater",
+        "descricao": "No início dos anos 2000, a intensa rivalidade entre o havaiano Andy Irons e Kelly Slater marcou uma era de ouro no surf competitivo. Irons conquistou três títulos mundiais consecutivos (2002, 2003, 2004), desafiando o domínio de Slater.",
+        "ano": "2002",
+        "link": "https://www.worldsurfleague.com/posts/452770/a-timeline-of-professional-surfings-history"
+    },
+    {
+        "nome": "A popularização do 'Aerial' (Aéreo)",
+        "descricao": "Manobras aéreas, onde o surfista se lança para fora da onda, tornaram-se um elemento central do surf de alta performance nos anos 2000, impulsionadas por surfistas como Kelly Slater, Dane Reynolds e mais tarde, John John Florence.",
+        "ano": "2005",
+        "link": "https://www.surfertoday.com/surfing/how-to-do-an-air-in-surfing"
+    },
+    {
+        "nome": "Stephanie Gilmore: Domínio e Estilo",
+        "descricao": "Stephanie Gilmore venceu o título mundial em seu ano de estreia no circuito, em 2007. Com um estilo clássico e poderoso, ela conquistou um total de 8 títulos mundiais, tornando-se uma das maiores surfistas de todos os tempos.",
+        "ano": "2007",
+        "link": "https://www.worldsurfleague.com/athletes/673/stephanie-gilmore/tour"
+    },
+    {
+        "nome": "John John Florence e o Filme 'View from a Blue Moon'",
+        "descricao": "Em 2015, o havaiano John John Florence lançou 'View from a Blue Moon', o primeiro filme de surf filmado inteiramente em 4K. O filme redefiniu a cinematografia do surf e mostrou seu talento extraordinário, um ano antes de ele ganhar seu primeiro título mundial.",
+        "ano": "2015",
+        "link": "https://www.redbull.com/us-en/films/view-from-a-blue-moon"
+    },
+    {
+        "nome": "Maya Gabeira e o Recorde Mundial em Nazaré",
+        "descricao": "A surfista brasileira Maya Gabeira estabeleceu um novo Recorde Mundial do Guinness em 2020 ao surfar uma onda de 22.4 metros (73.5 pés) em Nazaré, Portugal, a maior onda já surfada por uma mulher.",
+        "ano": "2020",
+        "link": "https://www.guinnessworldrecords.com/news/2020/9/maya-gabeira-surfs-to-new-record-for-largest-wave-surfed-unlimited-female-631621"
+    },
+    {
+        "nome": "Gabriel Medina: O Primeiro Campeão Mundial Brasileiro",
+        "descricao": "Em 2014, Gabriel Medina se tornou o primeiro brasileiro a vencer o campeonato mundial de surf, dando início a uma era de domínio brasileiro conhecida como 'Brazilian Storm'. Ele conquistaria mais dois títulos em 2018 e 2021.",
+        "ano": "2014",
+        "link": "https://www.worldsurfleague.com/athletes/1085/gabriel-medina/tour"
+    },
+    {
+        "nome": "A Invenção da GoPro e a Perspectiva do Surfista",
+        "descricao": "A invenção da câmera de ação GoPro no início dos anos 2000 permitiu que surfistas capturassem imagens de alta qualidade de seu próprio ponto de vista, dentro do tubo e durante as manobras, mudando a forma como o surf é filmado e compartilhado.",
+        "ano": "2004",
+        "link": "https://gopro.com/en/us/news/gopro-founder-nick-woodman-surfs-with-the-new-hero10-black"
+    },
+    {
+        "nome": "O Surf em Rios e a Onda de Pororoca",
+        "descricao": "O surf não se limita ao oceano. Fenômenos como a Pororoca na Amazônia, uma onda de maré que sobe o rio, atraem surfistas em busca de ondas que podem durar vários minutos, proporcionando uma experiência única.",
+        "ano": "1999",
+        "link": "https://www.nationalgeographic.com/adventure/article/pororoca-surfing-the-amazon"
+    },
+    {
+        "nome": "A Evolução dos Materiais: Fibra de Vidro e Espuma",
+        "descricao": "Após a Segunda Guerra Mundial, o desenvolvimento de espuma de poliuretano e resina de fibra de vidro nos anos 50 substituiu as pesadas pranchas de madeira. Essa mudança permitiu a criação de pranchas muito mais leves, resistentes e com designs inovadores.",
+        "ano": "1950",
+        "link": "https://www.surfer.com/features/the-history-of-surfboard-design/"
+    },
+  {
+    "nome": "J-Bay (Jeffreys Bay)",
+    "descricao": "Uma das direitas mais longas e rápidas do mundo, localizada na África do Sul. Famosa por seções de performance e tubos.",
+    "ano": "1960",
+    "link": "https://www.worldsurfleague.com/events/2023/mct/50/corona-open-j-bay",
+    "tags": [
+      "pico de surf",
+      "ondas de direita",
+      "África do Sul",
+      "onda de classe mundial"
+    ]
+  },
+  {
+    "nome": "Cutback",
+    "descricao": "Manobra fundamental onde o surfista faz uma curva radical para reverter a direção e voltar à parte mais potente da onda (o 'pocket').",
+    "ano": "1955",
+    "link": "https://www.surfertoday.com/surfing/how-to-do-a-cutback-in-surfing",
+    "tags": [
+      "manobra básica",
+      "técnica",
+      "performance",
+      "fluidez"
+    ]
+  },
+  {
+    "nome": "Duke Kahanamoku",
+    "descricao": "Nadador olímpico havaiano e o principal responsável por popularizar o surf moderno pelo mundo, sendo considerado o 'pai do surf'.",
+    "ano": "1890",
+    "link": "https://duke-kahanamoku.org/",
+    "tags": [
+      "lenda do surf",
+      "Havaí",
+      "pioneiro",
+      "história do surf"
+    ]
+  },
+  {
+    "nome": "Leash (Cordinha)",
+    "descricao": "Equipamento de segurança essencial que conecta o tornozelo do surfista à prancha, prevenindo que ela se afaste após uma queda.",
+    "ano": "1971",
+    "link": "https://www.surfreview.com.br/leash-historia-e-tipos/",
+    "tags": [
+      "equipamento de segurança",
+      "invenção",
+      "acessório",
+      "modernização"
+    ]
+  },
+  {
+    "nome": "Rip Curl",
+    "descricao": "Marca australiana fundada por surfistas, mundialmente famosa por seus wetsuits de alta performance e artigos de surfwear.",
+    "ano": "1969",
+    "link": "https://www.ripcurl.com/",
+    "tags": [
+      "marca de surf",
+      "wetsuits",
+      "Austrália",
+      "indústria"
+    ]
+  },
+  {
+    "nome": "Cloudbreak",
+    "descricao": "Uma das ondas mais potentes do mundo, localizada em Fiji. É uma esquerda tubular que quebra sobre um recife de coral em mar aberto.",
+    "ano": "1970",
+    "link": "https://www.surfline.com/surf-report/cloudbreak/5842041f4e65fad6a77085c8",
+    "tags": [
+      "pico de surf",
+      "ondas pesadas",
+      "Fiji",
+      "esquerda"
+    ]
+  },
+  {
+    "nome": "Floater",
+    "descricao": "Manobra onde o surfista desliza a prancha por cima da crista ou espuma da onda, mantendo-se na parte superior antes de retornar à face.",
+    "ano": "1975",
+    "link": "https://www.surfertoday.com/surfing/how-to-do-a-floater-in-surfing",
+    "tags": [
+      "manobra avançada",
+      "técnica de transição",
+      "surf de performance"
+    ]
+  },
+  {
+    "nome": "Tom Curren",
+    "descricao": "Lenda americana do surf, tricampeão mundial, conhecido por seu estilo clássico, fluidez e inovação nas manobras de borda.",
+    "ano": "1964",
+    "link": "https://encyclopediaofsurfing.com/entries/curren-tom/",
+    "tags": [
+      "lenda do surf",
+      "surfista profissional",
+      "estilo clássico",
+      "tradição"
+    ]
+  },
+  {
+    "nome": "Gun (Prancha)",
+    "descricao": "Prancha de surf longa e estreita, projetada especificamente para descer ondas gigantes (big waves), garantindo velocidade e estabilidade.",
+    "ano": "1960",
+    "link": "https://www.surfstitch.com/blog/surfboard-types-the-gun/",
+    "tags": [
+      "equipamento",
+      "prancha especializada",
+      "big waves",
+      "shape de prancha"
+    ]
+  },
+  {
+    "nome": "WSL (World Surf League)",
+    "descricao": "Organização que rege o circuito mundial de surf profissional (Championship Tour), responsável pelos principais eventos e rankings.",
+    "ano": "1976",
+    "link": "https://www.worldsurfleague.com/",
+    "tags": [
+      "organização",
+      "circuito mundial",
+      "competição",
+      "esporte profissional"
+    ]
+  },
+  {
+    "nome": "Teahupo'o",
+    "descricao": "Onda tubular de classe mundial no Taiti, conhecida por sua espessura, força e por quebrar em águas rasas sobre o recife de coral.",
+    "ano": "1980",
+    "link": "https://www.redbull.com/br-pt/teahupoo-o-monstro-do-tahiti",
+    "tags": [
+      "pico de surf",
+      "tubos pesados",
+      "Taiti",
+      "onda olímpica"
+    ]
+  },
+  {
+    "nome": "Reverse (Reversão)",
+    "descricao": "Manobra aérea onde o surfista executa um giro de 180 graus (ou mais) no ar, revertendo o sentido da prancha antes de aterrissar.",
+    "ano": "1990",
+    "link": "https://www.surfertoday.com/surfing/how-to-do-a-reverse-in-surfing",
+    "tags": [
+      "manobra aérea",
+      "surf moderno",
+      "inovação",
+      "performance"
+    ]
+  },
+  {
+    "nome": "Layne Beachley",
+    "descricao": "Surfista australiana, sete vezes campeã mundial (sendo seis consecutivas), uma das atletas mais dominantes da história do surf feminino.",
+    "ano": "1972",
+    "link": "https://laynebeachley.com/",
+    "tags": [
+      "lenda do surf",
+      "campeã mundial",
+      "surf feminino",
+      "Austrália"
+    ]
+  },
+  {
+    "nome": "Quilha Quadriquilha (Quad Fin)",
+    "descricao": "Configuração de quatro quilhas que oferece maior velocidade e projeção, comumente usada em ondas menores ou em pranchas mais largas.",
+    "ano": "1981",
+    "link": "https://www.surfertoday.com/surfing/the-quad-fin-surfboard-setup",
+    "tags": [
+      "equipamento",
+      "configuração de quilhas",
+      "inovação",
+      "shaping"
+    ]
+  },
+  {
+    "nome": "Waimea Bay",
+    "descricao": "Baía no North Shore de Oahu, Havaí, local onde foram surfadas as primeiras ondas gigantes e sede do Eddie Aikau Big Wave Invitational.",
+    "ano": "1957",
+    "link": "https://www.surfline.com/surf-report/waimea-bay/5842041f4e65fad6a7708785",
+    "tags": [
+      "pico de surf",
+      "big waves",
+      "Havaí",
+      "local histórico",
+      "onda de inverno"
+    ]
+  },
+  {
+    "nome": "Mavericks",
+    "descricao": "Pico de ondas gigantes no Norte da Califórnia, conhecido por suas águas frias e ondas extremamente perigosas, quebrando longe da costa.",
+    "ano": "1975",
+    "link": "https://www.redbull.com/br-pt/mavericks-a-onda-mais-assustadora-do-mundo",
+    "tags": [
+      "pico de surf",
+      "big waves",
+      "Califórnia",
+      "ondas frias"
+    ]
+  },
+  {
+    "nome": "360",
+    "descricao": "Manobra onde o surfista realiza uma rotação completa de 360 graus na face da onda, utilizando a velocidade e a borda da prancha.",
+    "ano": "1985",
+    "link": "https://www.surfertoday.com/surfing/how-to-do-a-360-in-surfing",
+    "tags": [
+      "manobra avançada",
+      "performance",
+      "rotação",
+      "técnica"
+    ]
+  },
+  {
+    "nome": "Gerry Lopez",
+    "descricao": "Surfista havaiano, apelidado de 'Mr. Pipeline' devido à sua maestria em surfar tubos. Conhecido também como shaper de pranchas.",
+    "ano": "1948",
+    "link": "https://encyclopediaofsurfing.com/entries/lopez-gerry/",
+    "tags": [
+      "lenda do surf",
+      "mestre dos tubos",
+      "Havaí",
+      "shaper"
+    ]
+  },
+  {
+    "nome": "Epóxi (Construção)",
+    "descricao": "Tipo de resina e construção utilizada em pranchas de surf que as torna mais leves, mais flutuantes e mais resistentes que o poliuretano tradicional.",
+    "ano": "2000",
+    "link": "https://www.surfline.com/surf-science/epoxy-vs-polyurethane-surfboards/55694c92e10c715978f65796",
+    "tags": [
+      "equipamento",
+      "tecnologia de pranchas",
+      "material",
+      "inovação"
+    ]
+  },
+  {
+    "nome": "Deck (Antiderrapante)",
+    "descricao": "Almofada de tração de borracha ou espuma aplicada à rabeta da prancha para fornecer aderência extra para os pés, substituindo a parafina.",
+    "ano": "1980",
+    "link": "https://www.surfertoday.com/surfing/how-to-apply-a-surfboard-traction-pad",
+    "tags": [
+      "acessório",
+      "equipamento",
+      "tração",
+      "inovação"
+    ]
+  },
+  {
+    "nome": "Chicama",
+    "descricao": "Pico de surf no Peru famoso por possuir a onda esquerda mais longa do mundo, com seções que podem ser surfadas por mais de 2 km.",
+    "ano": "1960",
+    "link": "https://www.magicseaweed.com/Chicama-Surf-Report/1545/",
+    "tags": [
+      "pico de surf",
+      "esquerda",
+      "ondas longas",
+      "Peru"
+    ]
+  },
+  {
+    "nome": "Tube Ride (Tubular)",
+    "descricao": "Manobra essencial e de maior pontuação no surf, que consiste em surfar dentro do cilindro de água formado pela onda quebrando (o 'tubo').",
+    "ano": "1940",
+    "link": "https://www.surfertoday.com/surfing/how-to-get-pitted-in-surfing",
+    "tags": [
+      "manobra principal",
+      "técnica essencial",
+      "alta performance",
+      "o auge do surf"
+    ]
+  },
+  {
+    "nome": "Filipe Toledo",
+    "descricao": "Surfista profissional brasileiro, bicampeão mundial, conhecido por sua velocidade explosiva e manobras aéreas radicais e inovadoras.",
+    "ano": "1995",
+    "link": "https://www.worldsurfleague.com/athletes/1601/filipe-toledo",
+    "tags": [
+      "surfista profissional",
+      "campeão mundial",
+      "Brasil",
+      "aéreos"
+    ]
+  },
+  {
+    "nome": "Tavarua (Ilha)",
+    "descricao": "Pequena ilha resort em formato de coração em Fiji, que é o acesso principal para as ondas mundialmente famosas de Cloudbreak e Restaurants.",
+    "ano": "1978",
+    "link": "https://www.tavarua.com/",
+    "tags": [
+      "destino de surf",
+      "Fiji",
+      "resort",
+      "cultura de surf"
+    ]
+  },
+  {
+    "nome": "Alaia (Prancha Ancestral)",
+    "descricao": "Prancha de surf havaiana tradicional, feita de madeira maciça, sem quilhas e mais fina que as pranchas modernas. Representa o surf antigo.",
+    "ano": "1700",
+    "link": "https://www.alaiasurfboards.com/",
+    "tags": [
+      "história do surf",
+      "prancha ancestral",
+      "Havaí",
+      "equipamento tradicional"
+    ]
+  }
+]
